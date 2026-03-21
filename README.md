@@ -1,2 +1,3 @@
-# smart-blockchain-dapp-8fbr
-Automated issue comment bot repository for smart blockchain dapp
+# Smart Blockchain Dapp 8Fbr
+
+Automated issue comment bot repository.
